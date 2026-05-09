@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: auto;
+    background:rgb(213, 167, 255);
+}
+.heading{
+    font-size: 4em;
+    color: blueviolet;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    margin-top: 1rem;
+}
+.gallery{
+    margin-top: 3rem;
+    display: flex;
+    flex-wrap: wrap;
+
+}
+.images-div{
+    height: 50vh;
+    width: 16.3vw;
+    background-color: antiquewhite;
+    background-size: cover;
+}
+.image-1 {background-image: url('https://tse4.mm.bing.net/th/id/OIP.33McpU6hxbS7xOsrbsDVHgHaEJ?pid=Api&h=220&P=0');}
+.image-2{background-image: url('https://wallpapers.com/images/hd/neon-purple-aesthetic-lightbulb-ea2hkhfmhd9s3r5x.jpg');}
+.image-3{background-image: url('https://motionbgs.com/media/1427/aesthetic-tokyo-with-cat-on-the-roof.jpg');}
+.image-4{background-image: url('https://aestheticwallpapers.io/wallpaper/809088.jpg');}
+.image-5{background-image: url('https://i.pinimg.com/736x/44/0c/fb/440cfbc8d040ebabc692b8f03bc91cac.jpg');}
+.image-6{background-image: url('https://wallpapers.com/images/hd/light-purple-aesthetic-aubrieta-flowers-3723lxi1jv4su4wh.jpg');}
+.image-7{background-image: url('https://tse4.mm.bing.net/th/id/OIP.CFdpXOqDMqRamF1f6HZVLgHaJQ?pid=Api&h=220&P=0');}
+.image-8{background-image: url('https://tse3.mm.bing.net/th/id/OIP.I0mRceBT8PyOxo8ivZpecwHaJx?pid=Api&h=220&P=0');}
+.image-9{background-image: url('https://www.adobe.com/express/learn/blog/media_1fcf02c9210fce7738bab349cfacdb464d227e1c1.png?width=1200&format=pjpg&optimize=medium');}
+.image-10{background-image: url('https://tse2.mm.bing.net/th/id/OIP.QR_zA5F3DLBsgsDs0Nv7LQHaIr?pid=Api&h=220&P=0');}
+.image-11{background-image: url('https://tse2.mm.bing.net/th/id/OIP.p9AlkywPajrXQcBdNrTFtgHaHa?pid=Api&h=220&P=0');}
+.image-12{background-image: url('https://wallpapers.com/images/hd/light-purple-aesthetic-girly-elements-m3ekdedxwwdqemsn.jpg');}
+.image-13{background-image: url('https://i.pinimg.com/736x/53/6e/d7/536ed786f124cc17a3837f60d2cfb7bc.jpg');}
+.image-14{background-image: url('https://wallpapers.com/images/hd/purple-pastel-aesthetic-abstract-paint-8exigr63ghyt3454.jpg');}
+.image-15{background-image: url('https://tse3.mm.bing.net/th/id/OIP.EI_0iD6w0edNGgalKabpiAHaEo?pid=Api&h=220&P=0');}
+.image-16{background-image: url('https://i.pinimg.com/736x/39/2b/45/392b45288a3af7f61f0f68dff3a94aa3.jpg');}
+.image-17{background-image: url('https://aestheticwallpapers.io/wallpaper/925087.jpg');}
+.image-18{background-image: url('https://wallpapers.com/images/hd/purple-aesthetics-computer-pvf5r7el8modrl1w.jpg');}
+.image-19{background-image: url('https://i.pinimg.com/originals/dc/b3/27/dcb3277fd9de7412f7bdf13e400775b0.jpg');}
+.image-20{background-image: url('https://tse1.mm.bing.net/th/id/OIP.L6HZMIn4p7q6SltzfBF3BwHaEK?pid=Api&h=220&P=0');}
+.image-21{background-image: url('https://tse4.mm.bing.net/th/id/OIP.ji-N1fKU3EickJZHtaMIJwHaEO?pid=Api&h=220&P=0');}
+.image-22{background-image: url('https://i.pinimg.com/736x/d5/ea/d1/d5ead1a0495b7c30abe93f824d2078ed.jpg');}
+.image-23{background-image: url('https://m.media-amazon.com/images/I/71F8UULwTKL._AC_SL1500_.jpg ');}
+.image-24{background-image: url('https://m.media-amazon.com/images/I/815qe1BAZ+L._AC_SL1500_.jpg');}
+.show-more{
+    color: purple;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    height: 50px;
+    text-decoration: none;
+    font-size: 30px;
+    align-items: center;
+};
+.show-text{
+    color: purple;
+}
